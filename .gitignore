@@ -1,0 +1,42 @@
+# Secrets - never commit
+secrets.yaml
+*.token
+.storage/
+.cloud/
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Logs
+*.log
+*.log.fault
+*.log.1
+
+# Runtime / lock files
+*.lock
+.ha_run.lock
+
+# Caches
+.cache/
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+*.swp
+
+# HACS/component download artifacts (keep custom_components source, drop noise)
+deps/
+
+# Backups
+*.tar
+backups/
+
+# Third-party integrations managed by HACS / manual install - not authored here
+custom_components/
+
+# TTS cache (regenerated on demand)
+tts/
